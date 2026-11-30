@@ -2,6 +2,7 @@
 title: "Time: Ideas / keyword"
 draft: false
 ---
+time jump on google map
 ### the direction of time: where is future for you?
 Up/down
 left right

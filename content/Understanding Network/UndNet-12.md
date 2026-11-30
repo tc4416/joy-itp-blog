@@ -14,6 +14,26 @@ For the dafault topic, i was able to to receive the message through the broker. 
 ![[Pasted image 20261124141642.png|415]]
 ![[Pasted image 20261124150344.png|431]]
 
+#### checking mac address
+maclookup.app
+
+**certificatopn**
+const char rootCACertification[] = R"()"
+
+#### MQTT
+**Broker**
+Broker is like a server but different
+shiftr.io
+MQTT Explore
+connect to shiftr.io
+conndev b4s1l!
+host tigoe.net port1883
+
+websocket is last structured mqtt
+\
+machine does not know about the experience of death
+they don't care and we don't know how to let them care
+
 #### Quick Talk
 - no lots of text
 - get the point across with images instead of text

@@ -9,12 +9,13 @@ draft: false
 <img src = "media/time/time-mt32.jpg" width = 200px>
 </div>
 
-#### Keywords
+#### Keywords / Ideas
 - The Direction of Time
 - Spatial Orientation of Time
+
 At first, when I was brainstorming project ideas, I was looking around in my day-to-day life to see if there was something I could replace with a clock. Then I noticed the exit signs everywhere on the floor. And then we discussed the spatial orientation of time in class, like how different cultures place past and future in different orientations to themselves. It kind of just came together. No matter where you place yourself in the stream of time, it is always pointed toward the next moment, and exiting the current one.
 #### Hardware
-I was thinking od using quartz originally, but one problem for my exit sign light box is that it will create a shadow of the black gearbox will be cast onto my box front panel that might look kinda ugly. So i wanted to try using stepper motor to avoid the big shadow, and as a way for me to try out other time-related hardware. For my application, I'm using the basic stepper driver combo and the basic RTC timer:
+I was thinking of using quartz gearbox originally, but one problem for my exit sign light box is that it will create a shadow of the black gearbox will be cast onto my box front panel that might look kinda ugly. So i wanted to try using stepper motor to avoid the big shadow, and as a way for me to try out other time-related hardware. For my application, I'm using the basic stepper driver combo and the basic RTC timer:
 - 28BYJ-48
 - ULN2003 stepper driver
 - DS3231 RTC timer 
@@ -30,6 +31,7 @@ I started by following [this guide](https://learn.adafruit.com/adafruit-ds3231-p
 <div align = "center">
 <img src = "media/time/time-mt10.png" width = 400px>
 </div>
+
 **Step 3: RTC+ stepper**
 Now I have both Stepper and RTC working; I wanna try to see if I can make my stepper be the hour hand.
 Converting hour/minute/second to decimal hour:
@@ -41,7 +43,7 @@ I want to try the hall effects sensor I have (49E) first
 <div align = "center">
 <img src = "media/time/time-mt12.png" width = 200px>
 </div>
-Work perfect!!  *Magnet direction matters!** 
+Work perfect!!  Magnet direction matters!
 
 ![[time-mt22.mov]]
 I drilled a small hole in the back of the arrow and attached the Hall effect sensor to the back of the front panel with hot glue, and figured out the sensor value when the arrow is at 12 o'clock. So every time the device is powered up, the stepper motor will start spinning until it hits the position when the sensor is reading the value at 12 o'clock. I had the issue that sometimes it does not find the position on the first rotation, so I programmed it so that it rotates until it finds the spot.
