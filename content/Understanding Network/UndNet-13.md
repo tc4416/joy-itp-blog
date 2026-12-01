@@ -5,7 +5,7 @@ draft: false
 #### Readings
 
 **[A Brief Explanation of Public Key Encryption](https://blog.vrypan.net/2013/08/28/public-key-cryptography-for-non-geeks/) Panayotis Vryonis, 2013.**
-Love this reading! The symmetric & asymmetric key analogy is very clear. The fact that the key can be used as digital signature is also pretty cool.
+Love this reading! The symmetric & asymmetric key analogy is very clear. The fact that the key can be used as a digital signature is also pretty cool.
 
 **Edward W. Felten, [Nuts and Bolts of Encryption: A Primer for Policymakers](https://www.cs.princeton.edu/~felten/encryption_primer.pdf) 2017.**
 **Encryption Storage** 
@@ -35,7 +35,7 @@ Alice decrypting bob's message:
 I understand the vision and how it could help reduce waste and improve efficiency, but I also find the idea of connecting and tracking everything somewhat unnecessary. Just because we have the technology and the ability to collect data does not necessarily mean we need it, and collecting and managing this data also requires additional processing power and energy. I agree that there are some good uses of IoT though. I just don't think we need to apply it to everything.
 
 **Mark Warner, [The US Needs to Get Serious About Securing the Internet of Hackable Things](https://www.vice.com/en/article/senator-mark-warner-us-iot-security-wannacry/) 2017.**
-I think this is very important. A lot if us just want to enjoy the convenience when we purchase these device without thinking about what are some risk that can come with it. It is important for the vendors to be transparent and open about it. 
+I think this is very important. A lot of us just want to enjoy the convenience when we purchase these devices without thinking about what risks can come with them. It is important for the vendors to be transparent and open about it. 
 ![[Pasted image 20261201131059.png]]
-This is also a very good point that had not yet think about. It seems to be counterproductive when a functional hardware become unusable just because the software no longer support it, which might potentially produce a good amount of electronics waste that could have been avoid.
+This is also a very good point that I had not yet thought about. It seems to be counterproductive when functional hardware becomes unusable just because the software no longer supports it, which might potentially produce a significant amount of electronic waste that could have been avoided.
 ![[Pasted image 20261201133310.png]]
