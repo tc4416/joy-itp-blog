@@ -35,5 +35,7 @@ Alice decrypting bob's message:
 I understand the vision and how it could help reduce waste and improve efficiency, but I also find the idea of connecting and tracking everything somewhat unnecessary. Just because we have the technology and the ability to collect data does not necessarily mean we need it, and collecting and managing this data also requires additional processing power and energy. I agree that there are some good uses of IoT though. I just don't think we need to apply it to everything.
 
 **Mark Warner, [The US Needs to Get Serious About Securing the Internet of Hackable Things](https://www.vice.com/en/article/senator-mark-warner-us-iot-security-wannacry/) 2017.**
-I think this is very important
+I think this is very important. A lot if us just want to enjoy the convenience when we purchase these device without thinking about what are some risk that can come with it. It is important for the vendors to be transparent and open about it. 
 ![[Pasted image 20261201131059.png]]
+This is also a very good point that had not yet think about. It seems to be counterproductive when a functional hardware become unusable just because the software no longer support it, which might potentially produce a good amount of electronics waste that could have been avoid.
+![[Pasted image 20261201133310.png]]
