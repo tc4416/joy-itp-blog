@@ -2,9 +2,27 @@
 title: "Time: Final"
 draft: false
 ---
-<div align = "center">
-<img src = "media/time/time-final-1.png" width = 400px>
-</div>
+#### Process
+**Getting raspberry pi to work.**
+This is my first time working with pi
+Mac address + register the device to sandbox
+![[Pasted image 20261130132642.png]]
+
+![[Screenshot 2026-11-30 at 1.27.15 PM.png]]
+
+
+Piniout:
+![[Pasted image 20261130134837.png]]
+Trying OpenCV library:
+![[Pasted image 20261130143846.png|292]] ![[Pasted image 20261130144120.png|358]]
+
+
+
+
+
+
+
+
 
 #### Continue of my TouchDesigner project
 I have always wanted to make a physical clock that only shows time when people are not looking at it. I got to try this out using TouchDesigner during summer and made this pice. For my final, I am thinking make the physical version of this happen. I was thinking using frosted acrylic (as i always do lol), and have the clock face moving close and far away from the acrylic to create blurry effect.
