@@ -19,9 +19,12 @@ Trying OpenCV library:
 
 
 
+IP address 10.23.11.185
 
 
+![[Pasted image 20261205183758.png|218]]
 
+![[Pasted image 20261205183807.png|300]]
 
 
 #### Continue of my TouchDesigner project
