@@ -9,3 +9,8 @@ One thing that stood out to me was when we talked about internet infrastructure.
 The other thing that I liked was when we set up our own servers and used internet protocols. It was very hard for me to understand the file structure of the server, and the fact that Arjun was so good at all of this low-key stressed me out (haha). But actually seeing it working and letting people access my server was fun. I wish I had time to set up a more interesting interaction/microservice on my website.
 
 One thing I don't like about all these internet things is all the acronyms. They are very hard to remember, and when there are three of them in one sentence my brain kinda just gives up on understanding. I guess it makes sense to use them when the names are too long, but it is not very helpful for the general public to understand how the internet works.
+
+Other question:
+- At which stage of the information transfer in the network does encrypting and decrypting happen?
+	- remember sometimes my iMessage would say "encrypted." How important is it for day-to-day messages to be encrypted?
+- How can we, as regular internet users, contribute to a sustainable internet structure? Or is it something that we can't do much about?
