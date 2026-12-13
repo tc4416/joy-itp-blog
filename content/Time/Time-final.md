@@ -22,9 +22,37 @@ Trying OpenCV library:
 IP address 10.23.11.185
 
 
+#### Motor 
+**motor selection**
 ![[Pasted image 20261205183758.png|218]]
 
 ![[Pasted image 20261205183807.png|300]]
+**Calibrating**
+move motor back to when it stop, drive 400 steps and calculate the distance (8mm)
+
+![[Pasted image 20261210000353.png]]
+**LM317**
+![[Pasted image 20261210151541.png]]
+
+![[Pasted image 20261211151235.png]]
+
+
+camera view check
+![[Pasted image 20261211175657.png|335]]
+rpicam-still -o test.jpg
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 #### Continue of my TouchDesigner project
