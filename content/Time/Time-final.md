@@ -2,6 +2,9 @@
 title: "Time: Final"
 draft: false
 ---
+#### Ideation
+For my final project, I am making a clock that only shows time clearly when people are not looking at it.
+
 #### Process
 **Getting raspberry pi to work.**
 This is my first time working with pi
@@ -53,8 +56,7 @@ rpicam-still -o test.jpg
 
 
 
-
-
+---------------------------
 #### Continue of my TouchDesigner project
 I have always wanted to make a physical clock that only shows time when people are not looking at it. I got to try this out using TouchDesigner during summer and made this pice. For my final, I am thinking make the physical version of this happen. I was thinking using frosted acrylic (as i always do lol), and have the clock face moving close and far away from the acrylic to create blurry effect.
 <div align = "center">
@@ -76,7 +78,7 @@ But if I were to work on this, here is how my piece would be different:
 </div>
 
 - play with the hands shapes
-- way to blur things? differen materials? stacking materials? -> focus eleme
+- way to blur things? differen materials? stacking materials? -> focus element
 ns
 - filtered effect
 - project time 

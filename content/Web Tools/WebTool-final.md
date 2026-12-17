@@ -12,6 +12,8 @@ The process of exchanging parts is relatively simple. People who need parts ask 
 
 My tool will be for both people who need things and people who own extra things. Because posting an extra part or requesting a part might be something people do in between work, I want to make sure this tool is very simple, without an overly complicated process. I used HTML, CSS, and JavaScript for the front end, and Supabase for the back end. The layout is relatively simple, I was able to to figure it out with some simple flex boxes in CSS and multiple divs situation. Some new thing I learned is [modal popup window](https://www.w3schools.com/howto/howto_css_modals.asp). Because I want to keep my page minimalistic and clean, I use mostly popup windows when taking input. For the data, Supabase stores everything people submit in a table, including their name, email, tool name, quantity, and whether they have or need the part. Pictures are stored separately in a Supabase storage bucket, and the table saves the path to each picture along with each entry. I also used Supabase's authentication system so people can sign up with their email and password. I didn't have it originally because I felt like having to log in might make people not want to bother to use this tool, but I realized I have to, because when a tool/parts is no longer active, the person who logged it on should have a way to indicate that.
 
+user testing
+
 **Future Improvement**:
 - Add image identification feature?
 - Add a "note" field
