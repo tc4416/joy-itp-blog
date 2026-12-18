@@ -4,6 +4,7 @@ draft: false
 ---
 **Title option:**
 - blur clock / out of time / temporality
+
 I wasn't able to finish this project by the end of the semester because I broke one of my micro stepper motors at the very last assembly step. But my new part is on the way and I will finish it during winter break and update this documentation.
 <div align = "center">
 <img src = "IMG_1463.jpg" width = 400px>
